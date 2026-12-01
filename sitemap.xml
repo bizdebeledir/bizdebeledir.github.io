@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://bizdebeledir.github.io/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/videos.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/shorts.html</loc>
@@ -70,6 +70,36 @@
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/movzu/dost.html</loc>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/FfxY4_F1YWQ.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FfxY4_F1YWQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>“Təbii gül” dedilər, üzüm tutuldu 😂</video:title>
+      <video:description>“Təbii gül” dedilər, üzüm tutuldu 😂. Təbii gülmək istədim, amma kamera açılan kimi sifətim daş kimi oldu. Dostum da gülməkdən saxlaya bilmədi.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FfxY4_F1YWQ</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/SXoNH2QY4g0.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/SXoNH2QY4g0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Qohum yenə soruşdu: toyun nə vaxtdı? 😂</video:title>
+      <video:description>Qohum yenə soruşdu: toyun nə vaxtdı? 😂. Məclisə getdim, hələ salam-əlikdən qabaq toy tarixini soruşdular. Mən də boşqabı özümə sipər elədim.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/SXoNH2QY4g0</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/qfYmfsGsa5s.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qfYmfsGsa5s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Müdir zarafat elədi, mən də məcbur güldüm 😂</video:title>
+      <video:description>Müdir zarafat elədi, mən də məcbur güldüm 😂. Müdir öz zarafatına özü güldü. Mən də fikirləşdim ki, gülməsəm nə olar, gülüm də, nə eləyim.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/qfYmfsGsa5s</video:player_loc>
+    </video:video>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/video/H-Cbm2ig0ks.html</loc>
