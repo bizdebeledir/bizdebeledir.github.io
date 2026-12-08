@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://bizdebeledir.github.io/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/videos.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/shorts.html</loc>
@@ -70,6 +70,36 @@
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/movzu/dost.html</loc>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/GXdZl8rMnmU.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/GXdZl8rMnmU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Arvad “iki dəqiqə” dedi, kişi hər şeyi başa düşdü 😂</video:title>
+      <video:description>Arvad “iki dəqiqə” dedi, kişi hər şeyi başa düşdü 😂. Evdən çıxmağa hazırlaşırsan, soruşursan “hazır oldun?”, cavab gəlir: “iki dəqiqəyə gəlirəm”. Ondan sonra artıq ayaqqabını çıxarıb rahat oturmaq qalır. 😂 Sizdə də “iki.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/GXdZl8rMnmU</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/3vx_xhDq_to.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3vx_xhDq_to/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Şəkildə hamı qabağa keçmək istəyir 😂</video:title>
+      <video:description>Şəkildə hamı qabağa keçmək istəyir 😂. Şəkil çəkilən kimi hamı özünü qabağa atır. Axırda kadra kimin düşdüyü bilinmir.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/3vx_xhDq_to</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/KVR8AMkoerQ.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/KVR8AMkoerQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Taksi sürücüsü yolu məndən soruşdu! 😂</video:title>
+      <video:description>Taksi sürücüsü yolu məndən soruşdu! 😂. Tələsirsən, taksiyə minirsən, sürücü isə yolu səndən soruşur! 😂 Axırda adamın özü maşını sürməyi gəlir. Sizin başınıza taksidə ən qəribə nə gəlib?.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/KVR8AMkoerQ</video:player_loc>
+    </video:video>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/video/KrSctIeX4dg.html</loc>
