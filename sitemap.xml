@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://bizdebeledir.github.io/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/videos.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/shorts.html</loc>
@@ -70,6 +70,16 @@
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/movzu/dost.html</loc>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/rSS6nj53kO8.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rSS6nj53kO8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Arvad soruşdu: bu gün nə gündü? Qardaşlar, kömək! 😰</video:title>
+      <video:description>Arvad soruşdu: bu gün nə gündü? Qardaşlar, kömək! 😰. Səhv cavab verməyə haqqın yoxdu. Qardaş, tez yazın, nə gündü? 👇.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rSS6nj53kO8</video:player_loc>
+    </video:video>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/video/zsBgLEWoXQk.html</loc>
