@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://bizdebeledir.github.io/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/videos.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/shorts.html</loc>
@@ -70,6 +70,36 @@
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/movzu/dost.html</loc>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/jRu7bykTp0s.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jRu7bykTp0s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>12 Dekabr: ata və oğul birlikdə gül qoyur</video:title>
+      <video:description>12 Dekabr: ata və oğul birlikdə gül qoyur. Heydər Əliyevin anım günü. Uşaq da bu xatirəyə qoşulmaq istəyir. Siz də xatirəsini anırsız?.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jRu7bykTp0s</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/Pb4G_Jc6FU0.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Pb4G_Jc6FU0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Qayıdanda alarıq sözü artıq işləmir 😅</video:title>
+      <video:description>Qayıdanda alarıq sözü artıq işləmir 😅. Uşaq keçən dəfəni unutmayıb. Sizi hansı sözlə aldadırdılar? 👇.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Pb4G_Jc6FU0</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/0JZJV_DxG9E.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0JZJV_DxG9E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Gəl, gəl, gəl deyən kişi axırda nə etdi 🚗</video:title>
+      <video:description>Gəl, gəl, gəl deyən kişi axırda nə etdi 🚗. Maşın saxlatdıran hər həyətdə var. Sizə maşın saxlatdıran kimdi? 👇.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0JZJV_DxG9E</video:player_loc>
+    </video:video>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/video/52sRGGtUxfk.html</loc>
