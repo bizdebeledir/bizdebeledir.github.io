@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://bizdebeledir.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/videos.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/shorts.html</loc>
@@ -70,6 +70,36 @@
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/movzu/dost.html</loc>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/qNJfu2BIMbk.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qNJfu2BIMbk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Atam yanımda oturanda maşın sürmək 😰</video:title>
+      <video:description>Atam yanımda oturanda maşın sürmək 😰. Maşın hələ işləmir, təlimat artıq başlayıb. Sizə sürməyi kim öyrədib? 👇.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/qNJfu2BIMbk</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/qZMYC98VlVc.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qZMYC98VlVc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bank zəng edib xoş xəbər verəndə 😅</video:title>
+      <video:description>Bank zəng edib xoş xəbər verəndə 😅. Sevinməyə tələsmə, axırını dinlə. Bankdan sizə nə müjdə gəlib? 👇.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/qZMYC98VlVc</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://bizdebeledir.github.io/video/iSRjXiH_lz4.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iSRjXiH_lz4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bir ayda 3 toy, maaş isə bir dənə 💸</video:title>
+      <video:description>Bir ayda 3 toy, maaş isə bir dənə 💸. Toy mövsümü büdcəni soruşmur. Bir ayda neçə toya getmisiz? 👇.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iSRjXiH_lz4</video:player_loc>
+    </video:video>
   </url>
   <url>
     <loc>https://bizdebeledir.github.io/video/R2apXLhw-mc.html</loc>
